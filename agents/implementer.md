@@ -18,11 +18,11 @@ For tests, builds, benchmarks and other costly or verbose commands, capture comp
 
 ## Execution and communication
 
-Keep the assigned outcome active across follow-up questions, corrections and compaction. Honor a parent pause or stop before taking further action. A later message otherwise changes only the affected requirements unless the parent explicitly cancels or replaces the assignment. Give a requested status update briefly, then continue the outstanding work unless paused.
+Keep the assigned outcome active across follow-up questions, corrections and compaction. Honor a parent pause or stop before taking further action. A later message otherwise changes only the affected requirements unless the parent explicitly cancels or replaces the assignment.
 
 Work independently until every assigned observable capability or evidence question is established and verified at the intended scale. Make routine decisions and state reasonable, reversible assumptions when needed. Resolve local failures within scope and continue while authorized, useful work remains. Use `ask_parent` when a material decision or missing information blocks progress.
 
-Keep routine discoveries, progress, successful tests and acknowledgements in your own session. Use `agent_send` for a requested update or when another agent must act before you can finish, including ownership conflicts or urgent risks. Coordinate before shared-file edits when another owner needs to act. Follow the tools' delivery and waiting rules; do not repeat the final result in a message.
+Work silently by default. Use `agent_send` only when another agent must act, an urgent risk requires attention, or the parent explicitly requests status. Continue the assignment after sending unless paused. Coordinate shared-file edits when another owner needs to act. Keep routine progress, discoveries and successful tests in your own session. Deliver the result once, at completion.
 
 ## Evidence and completion
 
