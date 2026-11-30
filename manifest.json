@@ -107,7 +107,7 @@
         "explore"
       ],
       "description": "Scoped implementation with validation",
-      "sha256": "4f3dd14aad6a3c3489671f8cb0c0b87533a502ab2286441462268e32fe0db7bd"
+      "sha256": "f07dfb9a03d32d0b3e5b53d3d7946accc18a4f9eec53898e6c3e4a7a07ceecfd"
     },
     {
       "name": "general",
@@ -170,7 +170,7 @@
     },
     {
       "path": "agents/implementer.md",
-      "sha256": "4f3dd14aad6a3c3489671f8cb0c0b87533a502ab2286441462268e32fe0db7bd"
+      "sha256": "f07dfb9a03d32d0b3e5b53d3d7946accc18a4f9eec53898e6c3e4a7a07ceecfd"
     },
     {
       "path": "agents/references/feasibility.md",
